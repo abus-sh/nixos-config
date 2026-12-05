@@ -54,6 +54,7 @@ in
       # List of allowed unfree packages
       "corefonts"
       "discord"
+      "discord-unwrapped"
       "nvidia-settings"
       "nvidia-x11"
       "obsidian"
