@@ -265,9 +265,15 @@ in
           ms-python.debugpy
           ms-python.python
           ms-toolsai.jupyter
+          redhat.java
           tamasfe.even-better-toml
           vadimcn.vscode-lldb
           vivaxy.vscode-conventional-commits
+          vscjava.vscode-gradle
+          vscjava.vscode-java-debug
+          vscjava.vscode-java-dependency
+          vscjava.vscode-java-test
+          vscjava.vscode-maven
         ]
         ++ [
           vscode-extensions.rust-lang.rust-analyzer
