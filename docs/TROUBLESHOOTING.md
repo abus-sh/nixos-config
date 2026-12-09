@@ -38,3 +38,9 @@ the symlinks to let the GC run.
 To generate or update the dependencies file, run `$(nix-build -A <pname>.mitmCache.updateScript)`
 for the package. See [the manual](https://nixos.org/manual/nixpkgs/stable/#gradle) for more
 information.
+
+# Passing Flake Inputs to Modules
+
+Use the `specialArgs` property of `nixosSystem` to pass extra stuff in. For example, pass all of the
+flake's inputs in as `flake-inputs`. Ideally, this is just a short-term hack during testing and
+development. Based on [this article](https://midna.dev/nix/faq/flake-inputs.gmi).
