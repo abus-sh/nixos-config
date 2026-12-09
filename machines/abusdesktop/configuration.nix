@@ -181,6 +181,7 @@ in
 
   environment.systemPackages = with pkgs; [
     archipelago
+    arion
     bintools
     cargo
     cargo-expand
@@ -189,6 +190,7 @@ in
     dig
     direnv
     discord
+    docker-client
     docker-credential-helpers
     dos2unix
     element-desktop
@@ -305,8 +307,12 @@ in
     };
   };
 
-  # Enable Docker
-  virtualisation.docker.enable = true;
+  virtualisation.docker.enable = false;
+  virtualisation.podman = {
+    enable = true;
+    dockerSocket.enable = true;
+    defaultNetwork.settings.dns_enabled = true;
+  };
 
   # ZeroTier
   services.zerotierone = {
