@@ -16,6 +16,7 @@ let
     "input"
     "lp"
     "networkmanager"
+    "podman"
     "scanner"
     "vboxusers"
   ];
