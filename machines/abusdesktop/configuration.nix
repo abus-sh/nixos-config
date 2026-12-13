@@ -205,7 +205,7 @@ in
     kdePackages.kcalc
     kdePackages.kdeconnect-kde
     kdePackages.kdeplasma-addons
-    libreoffice-qt6-fresh
+    libreoffice-qt
     libsecret
     mkcert
     neo-cowsay
