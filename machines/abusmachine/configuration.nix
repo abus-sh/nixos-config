@@ -238,7 +238,7 @@ in
     jq
     kdePackages.kcalc
     kdePackages.kdeconnect-kde
-    libreoffice-qt6-fresh
+    libreoffice-qt
     libva-utils
     libsecret
     mkcert
