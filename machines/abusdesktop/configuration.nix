@@ -23,6 +23,7 @@ in
     # Include the results of the hardware scan.
     ./hardware-configuration.nix
     ../../modules/users/abus.nix
+    ../../modules/services/flatpak.nix
   ];
 
   # Bootloader.
@@ -93,18 +94,6 @@ in
   services.locate = {
     enable = true;
     package = pkgs.plocate;
-  };
-
-  # Flatpak and add FlatHub repo
-  # https://wiki.nixos.org/wiki/Flatpak#Configure_Repositories_Globally
-  services.flatpak.enable = true;
-  systemd.services.configure-flathub-repo = {
-    after = [ "network.target" ];
-    wantedBy = [ "multi-user.target" ];
-    path = [ pkgs.flatpak ];
-    script = ''
-      flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
-    '';
   };
 
   networking.hostName = "abusdesktop";

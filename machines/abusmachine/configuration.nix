@@ -23,6 +23,7 @@ in
     # Include the results of the hardware scan.
     ./hardware-configuration.nix
     ../../modules/users/abus.nix
+    ../../modules/services/flatpak.nix
   ];
 
   # Bootloader.
@@ -98,16 +99,6 @@ in
   services.locate = {
     enable = true;
     package = pkgs.plocate;
-  };
-
-  # Flatpak and add FlatHub repo (from https://nixos.wiki/wiki/Flatpak)
-  services.flatpak.enable = true;
-  systemd.services.configure-flathub-repo = {
-    wantedBy = [ "multi-user.target" ];
-    path = [ pkgs.flatpak ];
-    script = ''
-      flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
-    '';
   };
 
   boot.initrd.luks.devices."luks-c9c4f91d-d176-43ad-b136-02b228cd15d1".device =
