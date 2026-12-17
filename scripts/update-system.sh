@@ -3,7 +3,7 @@ sudo nix-channel --update
 pushd ~/.nixos
 
 # Check if there are any uncommitted changes
-if git diff --exit-code HEAD; then
+if git diff --quiet HEAD; then
   GIT_CLEAN=1
 fi
 
