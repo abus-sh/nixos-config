@@ -26,4 +26,11 @@ else
   git commit -m "chore: apply updates"
 fi
 
+# Automatically apply updates if requested
+read -p "Update this system? [Y/n] " -n 1 -r answer
+echo
+if [[ $answer != [Nn] ]]; then
+  ./scripts/apply.py system
+fi
+
 popd
